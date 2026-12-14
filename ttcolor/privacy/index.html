@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Turbo Triangle: Color Rush</title>
+  <link rel="icon" type="image/png" href="../icon.png" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #101726;
+      --border: rgba(76, 226, 255, 0.28);
+      --accent: #4ce2ff;
+      --text: #eef6ff;
+      --muted: #9eb0c9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(76, 226, 255, 0.12), transparent 42%), var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .nav-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-right: 16px;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: rgba(76, 226, 255, 0.2);
+      color: var(--text);
+    }
+    .doc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 20px;
+    }
+    .header img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 24px;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    h2 {
+      margin: 24px 0 10px;
+      font-size: 17.5px;
+      color: var(--accent);
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+      font-size: 15px;
+    }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    a {
+      color: var(--accent);
+    }
+    .note {
+      background: rgba(76, 226, 255, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 14px 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    [data-lang] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-zh [data-lang="zh"] { display: block; }
+  </style>
+</head>
+<body class="lang-en">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="nav-links">
+        <a href="../main" id="navSupport">&larr; Support Page</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btnEn" class="active" type="button" onclick="setLang('en')">English</button>
+        <button id="btnZh" type="button" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <article class="doc" data-lang="en">
+      <div class="header">
+        <img src="../icon.png" alt="Color Rush Icon" />
+        <div>
+          <h1>Privacy Policy</h1>
+          <p class="meta">App: Turbo Triangle: Color Rush (Home Screen: Color Rush) &middot; Effective Date: December 14, 2026</p>
+        </div>
+      </div>
+
+      <p>This Privacy Policy explains how <strong>Song Xiquan</strong> ("we", "us", or "our") handles information when you play <strong>Turbo Triangle: Color Rush</strong> (the "App").</p>
+
+      <h2>1. Information We Do Not Collect Directly</h2>
+      <p>The App does not require account registration or login, and we do not operate our own backend servers to collect or store your personal information (such as your name, email address, phone number, or precise location).</p>
+      <p>Your gameplay progress, virtual coins, skill upgrades, unlocked cards, and sound/language settings are stored strictly locally on your device.</p>
+
+      <h2>2. Third-Party Advertising (Google AdMob)</h2>
+      <p>To keep the App free to play, we integrate <strong>Google AdMob</strong> (Google Mobile Ads SDK and Google User Messaging Platform / UMP) provided by Google LLC to display optional rewarded video ads and occasional interstitial ads.</p>
+      <p>Depending on your region and privacy choices, Google AdMob and its advertising partners may automatically collect and process certain data to deliver, personalize, and measure ads and prevent fraud, including:</p>
+      <ul>
+        <li><strong>Device Identifiers:</strong> Advertising identifier (IDFA, only if you grant Apple App Tracking Transparency permission) and device/app instance identifiers.</li>
+        <li><strong>Coarse Location:</strong> Approximate location inferred from your IP address.</li>
+        <li><strong>Usage &amp; Advertising Data:</strong> Ad views, clicks, and general product interactions needed for ad delivery and attribution.</li>
+        <li><strong>Diagnostics:</strong> Crash logs and performance metrics used to ensure SDK stability and app functionality.</li>
+      </ul>
+      <p>For details on how Google handles data, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Sites or Apps That Use Our Services</a>.</p>
+
+      <h2>3. Your Privacy Choices &amp; Controls</h2>
+      <ul>
+        <li><strong>Apple App Tracking Transparency (ATT):</strong> On iOS, the App asks for your permission before accessing the IDFA for personalized advertising. You may decline on the prompt or change your preference anytime under iOS <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>. Declining tracking will not restrict any gameplay features; you will simply receive non-personalized ads.</li>
+        <li><strong>EEA, UK &amp; Switzerland (GDPR / UK GDPR):</strong> If you are located in the European Economic Area, the United Kingdom, or Switzerland, you will be presented with a Google UMP consent dialog on first launch. You can review, modify, or withdraw your consent at any time inside the App via <strong>Settings &rarr; Privacy &rarr; Manage</strong>.</li>
+        <li><strong>Deleting Local Data:</strong> Because your game data is stored locally on your device, uninstalling the App deletes all locally stored game data immediately.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>The App is intended for a general audience and is not directed to children under 13 (or the minimum age required by applicable local law). We do not knowingly collect personal information directly from children. If you believe a child has provided personal information to us via email or support correspondence, please contact us and we will promptly delete it.</p>
+
+      <h2>5. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in legal requirements, third-party SDKs, or app features. Any updates will be posted on this page with a revised effective date.</p>
+
+      <h2>6. Contact Us</h2>
+      <div class="note">
+        If you have any questions or requests regarding this Privacy Policy, please contact:<br />
+        <strong>Developer:</strong> Song Xiquan<br />
+        <strong>Email:</strong> <a href="mailto:sxqengland001@gmail.com">sxqengland001@gmail.com</a><br />
+        <strong>Support Page:</strong> <a href="../main">https://sxq111.github.io/ttcolor/main</a>
+      </div>
+    </article>
+
+    <article class="doc" data-lang="zh">
+      <div class="header">
+        <img src="../icon.png" alt="Color Rush 图标" />
+        <div>
+          <h1>隐私政策</h1>
+          <p class="meta">应用名称：Turbo Triangle: Color Rush（桌面名：Color Rush） &middot; 生效日期：2026年12月14日</p>
+        </div>
+      </div>
+
+      <p>本隐私政策说明开发者 <strong>Song Xiquan</strong>（以下简称“我们”）在您游玩 <strong>Turbo Triangle: Color Rush</strong>（以下简称“本应用”）时如何处理相关信息。</p>
+
+      <h2>1. 我们不会直接收集的个人信息</h2>
+      <p>本应用无需注册或登录账号，我们也不自建服务器收集或上传您的个人身份信息（例如姓名、手机号、邮箱或精确地理位置）。</p>
+      <p>您的游戏关卡进度、虚拟金币、技能升级记录、成就卡牌以及语言/音效设置均仅保存在您的本地设备中。</p>
+
+      <h2>2. 第三方广告服务（Google AdMob）</h2>
+      <p>为保持本应用免费游玩，我们接入了 Google LLC 提供的 <strong>Google AdMob</strong>（Google 移动广告 SDK 及 Google 用户消息平台 UMP），用于在您主动点击时展示激励视频广告以及在关卡间隙展示少量插页式广告。</p>
+      <p>根据您所在地区和您的隐私授权选择，Google AdMob 及其广告合作伙伴可能会自动收集和处理以下类别的信息，用于广告投放、效果衡量及反作弊：</p>
+      <ul>
+        <li><strong>设备标识符：</strong> 广告标识符（IDFA，仅在您通过苹果应用跟踪透明度弹窗点击“允许”后才可获取）以及设备/应用实例标识符。</li>
+        <li><strong>粗略位置：</strong> 通过 IP 地址推断的大致地区信息（非精确 GPS 定位）。</li>
+        <li><strong>使用与广告数据：</strong> 广告展示、点击及基本产品互动记录。</li>
+        <li><strong>诊断数据：</strong> 崩溃日志与性能数据，用于保障广告 SDK 与应用的稳定运行。</li>
+      </ul>
+      <p>关于 Google 如何处理数据的详细说明，请查阅 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隐私政策</a> 及 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 合作伙伴应用数据使用说明</a>。</p>
+
+      <h2>3. 您的隐私选择与控制权</h2>
+      <ul>
+        <li><strong>苹果应用跟踪透明度（ATT）：</strong> 在 iOS 系统中，本应用在访问 IDFA 用于个性化广告前会征求您的许可。您可以选择“要求 App 不跟踪”，或随时在 iOS 系统 <strong>设置 &rarr; 隐私与安全性 &rarr; 跟踪</strong> 中修改授权。拒绝跟踪不会限制任何游戏功能，您仅会看到非个性化广告。</li>
+        <li><strong>欧盟、英国与瑞士用户（GDPR / UK GDPR）：</strong> 若您位于欧洲经济区、英国或瑞士，首次启动时将看到 Google UMP 隐私同意弹窗；您可随时在游戏内 <strong>设置 &rarr; 隐私设置 &rarr; 管理</strong> 中重新查看、修改或撤回您的同意选项。</li>
+        <li><strong>删除本地数据：</strong> 由于游戏进度全部保存在您本机，卸载本应用即可立即清除全部本地存档数据。</li>
+      </ul>
+
+      <h2>4. 儿童隐私</h2>
+      <p>本应用面向大众休闲玩家，不专门针对 13 周岁以下（或当地法律规定的数字同意最低年龄以下）的儿童设计。我们不会主动收集儿童的个人信息。若您认为有儿童通过客服邮件向我们提供了个人信息，请邮件联系我们，我们将第一时间删除。</p>
+
+      <h2>5. 本隐私政策的更新</h2>
+      <p>随着法律法规或第三方 SDK 要求的更新，我们可能会适时修订本隐私政策，更新后的版本将在本页面公布并更新生效日期。</p>
+
+      <h2>6. 联系我们</h2>
+      <div class="note">
+        如对本隐私政策有任何疑问或请求，请通过以下方式联系我们：<br />
+        <strong>开发者：</strong> Song Xiquan<br />
+        <strong>联系邮箱：</strong> <a href="mailto:sxqengland001@gmail.com">sxqengland001@gmail.com</a><br />
+        <strong>技术支持页：</strong> <a href="../main">https://sxq111.github.io/ttcolor/main</a>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 Song Xiquan &middot; Turbo Triangle: Color Rush
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.body.className = isZh ? 'lang-zh' : 'lang-en';
+      document.documentElement.lang = isZh ? 'zh-Hans' : 'en';
+      document.getElementById('btnEn').className = isZh ? '' : 'active';
+      document.getElementById('btnZh').className = isZh ? 'active' : '';
+      document.getElementById('navSupport').textContent = isZh ? '← 返回技术支持页' : '← Support Page';
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'zh' || q === 'en') {
+        setLang(q);
+        return;
+      }
+      var navLang = (navigator.language || '').toLowerCase();
+      setLang(navLang.indexOf('zh') === 0 ? 'zh' : 'en');
+    })();
+  </script>
+</body>
+</html>

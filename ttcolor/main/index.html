@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turbo Triangle: Color Rush — Official Support</title>
+  <link rel="icon" type="image/png" href="../icon.png" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #101726;
+      --border: rgba(76, 226, 255, 0.28);
+      --accent: #4ce2ff;
+      --text: #eef6ff;
+      --muted: #9eb0c9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(76, 226, 255, 0.14), transparent 42%),
+                  radial-gradient(circle at 85% 20%, rgba(255, 70, 175, 0.12), transparent 38%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      gap: 12px;
+    }
+    .nav-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-right: 16px;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: rgba(76, 226, 255, 0.2);
+      color: var(--text);
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    .hero img {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      flex-shrink: 0;
+      box-shadow: 0 6px 20px rgba(76, 226, 255, 0.25);
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      line-height: 1.25;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--text);
+    }
+    li { margin-bottom: 8px; }
+    .faq-item { margin-bottom: 14px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-q {
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .faq-a {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none;
+      border: 1px solid var(--accent);
+      color: var(--text);
+      background: rgba(76, 226, 255, 0.14);
+    }
+    .btn.secondary {
+      border-color: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .btn:hover { background: rgba(76, 226, 255, 0.24); }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    [data-lang] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-zh [data-lang="zh"] { display: block; }
+    @media (max-width: 560px) {
+      .hero { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body class="lang-en">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="nav-links">
+        <a href="./">Color Rush</a>
+        <a href="../privacy" id="navPrivacy">Privacy Policy</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btnEn" class="active" type="button" onclick="setLang('en')">English</button>
+        <button id="btnZh" type="button" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <div data-lang="en">
+      <section class="hero">
+        <img src="../icon.png" alt="Turbo Triangle: Color Rush App Icon" />
+        <div>
+          <h1>Turbo Triangle: Color Rush</h1>
+          <p>Fast-paced color-matching pixel arcade game for iOS. Glide, absorb matching pixel blocks, stack roguelike skills, and clear vibrant stages before time runs out.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Game Highlights</h2>
+        <ul>
+          <li><strong>Color-Match Pixel Absorption:</strong> Pilot the glowing triangle with smooth one-thumb joystick controls and erase pixels matching your active color.</li>
+          <li><strong>Roguelike 3-Choice Skills:</strong> Fill your energy bar to combine Rainbow Mode, Spinning Lasers, Chain Lightning, Size &amp; Speed Boosts, Lucky Cat coin multipliers, and more.</li>
+          <li><strong>20 Handcrafted Stages &amp; Cards:</strong> Progress through 20 pixel-art maps, upgrade permanent skills in the Skill Library, and collect milestone achievement cards.</li>
+          <li><strong>Play Offline Anytime:</strong> No account login required. All game progress is saved locally on your device.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Support &amp; FAQ</h2>
+        <div class="faq-item">
+          <div class="faq-q">How is my game progress saved?</div>
+          <p class="faq-a">Your coins, cleared stages, skill upgrades, and achievement cards are saved locally on your device. Uninstalling the app will remove local save data.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How do I change the language or mute audio?</div>
+          <p class="faq-a">Tap <strong>Settings</strong> on the main menu to switch between English and Simplified Chinese or toggle sound on/off at any time.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How do I manage ad privacy preferences?</div>
+          <p class="faq-a">You can update tracking permissions anytime in iOS <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>. Users in the EEA, UK, and Switzerland can also review or withdraw ad consent inside the game via <strong>Settings &rarr; Privacy &rarr; Manage</strong>.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Contact Developer</h2>
+        <p style="margin: 0; color: var(--muted);">Have a question, bug report, or feedback for <strong>Turbo Triangle: Color Rush</strong>? Reach out via email and we will get back to you as soon as possible.</p>
+        <div class="btn-row">
+          <a class="btn" href="mailto:sxqengland001@gmail.com?subject=Turbo%20Triangle%3A%20Color%20Rush%20Support">Email Support: sxqengland001@gmail.com</a>
+          <a class="btn secondary" href="../privacy">Read Privacy Policy</a>
+        </div>
+      </section>
+
+      <footer>
+        &copy; 2026 Song Xiquan &middot; Turbo Triangle: Color Rush &middot; <a href="../privacy">Privacy Policy</a>
+      </footer>
+    </div>
+
+    <div data-lang="zh">
+      <section class="hero">
+        <img src="../icon.png" alt="极速三角：色彩冲刺 图标" />
+        <div>
+          <h1>极速三角：色彩冲刺（Color Rush）</h1>
+          <p>轻松爽快的 iOS 像素色彩吞噬街机游戏。单手操控发光三角，吞噬同色像素块，组合肉鸽技能，在倒计时内清空整幅像素画！</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>核心特色</h2>
+        <ul>
+          <li><strong>同色像素吞噬：</strong> 流畅单手摇杆操控，随色彩轮播快速清理对应颜色的像素方块。</li>
+          <li><strong>肉鸽三选一构筑：</strong> 攒满能量槽即可在彩虹无敌、旋转激光、连锁闪电、体型放大、加速、招财猫等技能中自由组合。</li>
+          <li><strong>20 张手工像素关卡与卡牌图鉴：</strong> 局外强化技能仓库，达成里程碑解锁精美成就卡牌。</li>
+          <li><strong>无需登录、离线畅玩：</strong> 无需注册账号，游戏进度保存在您的本机设备中，无网络亦可畅玩核心关卡。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>常见问题与技术支持</h2>
+        <div class="faq-item">
+          <div class="faq-q">游戏进度保存在哪里？</div>
+          <p class="faq-a">您的金币、关卡进度、技能升级和卡牌收集均保存在当前设备本地；卸载应用将会清除本地存档。</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">如何切换中英文或关闭音效？</div>
+          <p class="faq-a">在主界面点击 <strong>设置</strong> 按钮，即可随时切换简体中文/英文，或开关游戏音乐与音效。</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">如何管理广告与隐私偏好？</div>
+          <p class="faq-a">您随时可以在 iOS 系统 <strong>设置 &rarr; 隐私与安全性 &rarr; 跟踪</strong> 中更改跟踪授权；欧盟、英国及瑞士用户还可直接在游戏内 <strong>设置 &rarr; 隐私设置 &rarr; 管理</strong> 中重新修改或撤回广告同意选项。</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>联系开发者</h2>
+        <p style="margin: 0; color: var(--muted);">如果您在游玩 <strong>Color Rush</strong> 时遇到任何问题、建议或合作反馈，欢迎通过邮件联系我们：</p>
+        <div class="btn-row">
+          <a class="btn" href="mailto:sxqengland001@gmail.com?subject=Color%20Rush%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">发送邮件：sxqengland001@gmail.com</a>
+          <a class="btn secondary" href="../privacy">查看隐私政策</a>
+        </div>
+      </section>
+
+      <footer>
+        &copy; 2026 Song Xiquan &middot; Turbo Triangle: Color Rush &middot; <a href="../privacy">隐私政策</a>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.body.className = isZh ? 'lang-zh' : 'lang-en';
+      document.documentElement.lang = isZh ? 'zh-Hans' : 'en';
+      document.getElementById('btnEn').className = isZh ? '' : 'active';
+      document.getElementById('btnZh').className = isZh ? 'active' : '';
+      document.getElementById('navPrivacy').textContent = isZh ? '隐私政策' : 'Privacy Policy';
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      if (q === 'zh' || q === 'en') {
+        setLang(q);
+        return;
+      }
+      var navLang = (navigator.language || '').toLowerCase();
+      setLang(navLang.indexOf('zh') === 0 ? 'zh' : 'en');
+    })();
+  </script>
+</body>
+</html>
